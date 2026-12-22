@@ -2,7 +2,7 @@
 
 Updated daily by Leverage Jobs. Apply on leveragejobs.com.
 
-**Total jobs:** 300 · **Updated:** 2026-12-21 UTC
+**Total jobs:** 300 · **Updated:** 2026-12-22 UTC
 
 ## How to use
 
@@ -12,6 +12,18 @@ Updated daily by Leverage Jobs. Apply on leveragejobs.com.
 
 | Company | Role | Location | Type | Posted | Apply |
 | --- | --- | --- | --- | --- | --- |
+| PwC | Privileged Access Management - Manager | United States | Full-time | 2026-12-22 | [Apply](https://www.leveragejobs.com/jobs/external/079f87d3-af98-4112-8f02-c6a4475bb691?utm_source=github&utm_medium=list&utm_campaign=big-4) |
+| PwC | Managed Services - Private Asr - Controller | United States | Full-time | 2026-12-22 | [Apply](https://www.leveragejobs.com/jobs/external/aae5a612-3c55-43c0-8b6a-4c42045d4bf0?utm_source=github&utm_medium=list&utm_campaign=big-4) |
+| PwC | Privacy and Data Trust, Senior Associate | Toronto | Full-time | 2026-12-22 | [Apply](https://www.leveragejobs.com/jobs/external/51747015-a28b-42dc-9227-1e90f3ba82e6?utm_source=github&utm_medium=list&utm_campaign=big-4) |
+| PwC | Data Management and Engineering, Senior Associate | Toronto | Full-time | 2026-12-22 | [Apply](https://www.leveragejobs.com/jobs/external/8b266a2c-1228-4518-8307-678928d1c682?utm_source=github&utm_medium=list&utm_campaign=big-4) |
+| PwC | Financial Reporting &#38; Tax Compliance, Manager (Bilingual FR/EN) | Québec City | Full-time | 2026-12-22 | [Apply](https://www.leveragejobs.com/jobs/external/b8738c9d-92e8-4fb2-abe8-57501a3ea1ab?utm_source=github&utm_medium=list&utm_campaign=big-4) |
+| PwC | Corporate Tax, Senior Associate (Bilingual FR/EN) | Montreal | Full-time | 2026-12-22 | [Apply](https://www.leveragejobs.com/jobs/external/e7e0c2ae-11ec-4886-addc-67935be28151?utm_source=github&utm_medium=list&utm_campaign=big-4) |
+| PwC | Commercial AI Strategy Director | United States | Full-time | 2026-12-22 | [Apply](https://www.leveragejobs.com/jobs/external/20caada4-2222-4c4c-aae2-b6a23733bbb3?utm_source=github&utm_medium=list&utm_campaign=big-4) |
+| PwC | Deals - Deal Valuation - Experienced Associate | United States | Full-time | 2026-12-22 | [Apply](https://www.leveragejobs.com/jobs/external/49846a29-2b46-4280-afda-fcf9b983cb21?utm_source=github&utm_medium=list&utm_campaign=big-4) |
+| PwC | AI Data Governance Engineer- Manager | United States | Full-time | 2026-12-22 | [Apply](https://www.leveragejobs.com/jobs/external/72ade6a1-e16d-4fbc-938c-36d471eae6c0?utm_source=github&utm_medium=list&utm_campaign=big-4) |
+| PwC | Deals - Capital Markets Accounting Advisory Services - Senior Associate | United States | Full-time | 2026-12-22 | [Apply](https://www.leveragejobs.com/jobs/external/a61fe2d4-c67a-42b8-af99-a8dd4ffd6a5e?utm_source=github&utm_medium=list&utm_campaign=big-4) |
+| PwC | Deals - CMAAS Project Management Advisory - Manager | United States | Full-time | 2026-12-22 | [Apply](https://www.leveragejobs.com/jobs/external/cc7bc9ea-90f2-47d4-9b1f-966fe5f27ff7?utm_source=github&utm_medium=list&utm_campaign=big-4) |
+| PwC | OGC Corporate Attorney, Director | United States | Full-time | 2026-12-22 | [Apply](https://www.leveragejobs.com/jobs/external/fdb26b07-08c8-48ce-84a1-476bf9357b2c?utm_source=github&utm_medium=list&utm_campaign=big-4) |
 | PwC | Acceleration Center - Data Engineer - Python - Experienced Associate | United States | Full-time | 2026-12-19 | [Apply](https://www.leveragejobs.com/jobs/external/1d9cacf5-51b0-4095-944f-851f1b64fc0a?utm_source=github&utm_medium=list&utm_campaign=big-4) |
 | PwC | Acceleration Center - AI Developer - Senior Associate | United States | Full-time | 2026-12-19 | [Apply](https://www.leveragejobs.com/jobs/external/817cac17-f173-445f-972d-5d11ea3a85fe?utm_source=github&utm_medium=list&utm_campaign=big-4) |
 | PwC | Acceleration Center - Data Engineer - Python - Manager | United States | Full-time | 2026-12-19 | [Apply](https://www.leveragejobs.com/jobs/external/a32f953b-5838-433c-89d0-3e2678e929a9?utm_source=github&utm_medium=list&utm_campaign=big-4) |
@@ -300,15 +312,3 @@ Updated daily by Leverage Jobs. Apply on leveragejobs.com.
 | PwC | Delivering Deal Value, Director | Toronto | Full-time | 2026-12-04 | [Apply](https://www.leveragejobs.com/jobs/external/f01354b0-582b-4a9b-92bb-3e53620e8742?utm_source=github&utm_medium=list&utm_campaign=big-4) |
 | PwC | Security Risk &#38; Engineering - Tech and Cyber Risk &#38; Compliance - Senior Manager | United States | Full-time | 2026-12-04 | [Apply](https://www.leveragejobs.com/jobs/external/26981261-5fc6-4426-aa49-046aa7166b0e?utm_source=github&utm_medium=list&utm_campaign=big-4) |
 | PwC | OGC Tax Counselor Attorney | United States | Full-time | 2026-12-04 | [Apply](https://www.leveragejobs.com/jobs/external/4f72c4b7-23b0-4232-b606-cadd7054f1c2?utm_source=github&utm_medium=list&utm_campaign=big-4) |
-| PwC | Finance Transformation - OneStream Consultant, Senior Associate | United States | Full-time | 2026-12-04 | [Apply](https://www.leveragejobs.com/jobs/external/79096456-8820-4afc-bae3-4c48780259eb?utm_source=github&utm_medium=list&utm_campaign=big-4) |
-| PwC | Sr Manager, Contract Negotiation and Drafting - Advisory Consulting Services | United States | Contract | 2026-12-04 | [Apply](https://www.leveragejobs.com/jobs/external/8b65fda1-b6e7-4055-98df-2e829e84fe7a?utm_source=github&utm_medium=list&utm_campaign=big-4) |
-| PwC | Sr Manager, Contract Negotiation and Drafting - Managed Services | United States | Contract | 2026-12-04 | [Apply](https://www.leveragejobs.com/jobs/external/ac8cbe64-82d1-436c-b305-f8dff068b6eb?utm_source=github&utm_medium=list&utm_campaign=big-4) |
-| PwC | Mergers and Acquisitions Tax - Senior Associate | United States | Full-time | 2026-12-04 | [Apply](https://www.leveragejobs.com/jobs/external/af5fb964-e858-4e88-ba0e-79a4d39d5673?utm_source=github&utm_medium=list&utm_campaign=big-4) |
-| PwC | Fraud Analytics- AI Engineer - Senior Associate | United States | Full-time | 2026-12-04 | [Apply](https://www.leveragejobs.com/jobs/external/ce3e669a-745d-47af-b789-e7218c4c290c?utm_source=github&utm_medium=list&utm_campaign=big-4) |
-| PwC | Microsoft D365 ERP (F&#38;O) AI/Copilot Functional Consultant - Senior Associate | United States | Full-time | 2026-12-04 | [Apply](https://www.leveragejobs.com/jobs/external/f6495b2b-eed7-4c2b-947e-0d291b895797?utm_source=github&utm_medium=list&utm_campaign=big-4) |
-| KPMG | Montréal Consultant, Internship (Summer '27) | Montreal, Canada | Internship | 2026-12-03 | [Apply](https://www.leveragejobs.com/jobs/external/b4f33a1b-3ebe-4749-bed3-4f3d78fdab68?utm_source=github&utm_medium=list&utm_campaign=big-4) |
-| KPMG | Intermediate Accountant, Assurance | Brossard, Canada | Full-time | 2026-12-03 | [Apply](https://www.leveragejobs.com/jobs/external/9ada61e9-cc40-4e0e-96cc-c1b9f403e0af?utm_source=github&utm_medium=list&utm_campaign=big-4) |
-| PwC | Corporate Tax, Manager | Vancouver | Full-time | 2026-12-03 | [Apply](https://www.leveragejobs.com/jobs/external/115ab057-0e14-4a14-bcfd-361cf7687163?utm_source=github&utm_medium=list&utm_campaign=big-4) |
-| PwC | Decision Scientist, Workforce Strategy | Toronto | Full-time | 2026-12-03 | [Apply](https://www.leveragejobs.com/jobs/external/4d8f4856-af4e-4ef3-a942-f2f5d50493c2?utm_source=github&utm_medium=list&utm_campaign=big-4) |
-| PwC | Private Tax Manager | Calgary | Full-time | 2026-12-03 | [Apply](https://www.leveragejobs.com/jobs/external/a2d8cd8c-1b8e-4a24-82e7-9cc6da986918?utm_source=github&utm_medium=list&utm_campaign=big-4) |
-| PwC | Analytics Developer | Toronto | Full-time | 2026-12-03 | [Apply](https://www.leveragejobs.com/jobs/external/c4a2f17a-ec7f-42a6-b6e5-da67f3b340d6?utm_source=github&utm_medium=list&utm_campaign=big-4) |
