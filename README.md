@@ -2,7 +2,7 @@
 
 Updated daily by Leverage Jobs. Apply on leveragejobs.com.
 
-**Total jobs:** 300 · **Updated:** 2026-12-24 UTC
+**Total jobs:** 300 · **Updated:** 2026-12-25 UTC
 
 ## How to use
 
@@ -14,6 +14,7 @@ Updated daily by Leverage Jobs. Apply on leveragejobs.com.
 | --- | --- | --- | --- | --- | --- |
 | PwC | Financial Markets &#38; Real Estate - Real Estate Data and Technology Senior Consultant | United States | Full-time | 2026-12-24 | [Apply](https://www.leveragejobs.com/jobs/external/214ce529-aabe-474b-a109-a54e1fb0d40b?utm_source=github&utm_medium=list&utm_campaign=big-4) |
 | PwC | Financial Markets &#38; Real Estate - General Corporate Real Estate Consultant - Senior Associate | United States | Full-time | 2026-12-24 | [Apply](https://www.leveragejobs.com/jobs/external/4edd31e5-ee52-4efa-9dce-dd68515443ae?utm_source=github&utm_medium=list&utm_campaign=big-4) |
+| eyecarecenter | Assistant Office Manager | Rocky Mount, NC / Rocky Mount - Sunset, Rocky Mount, North Carolina, United States | Full-time | 2026-12-23 | [Apply](https://www.leveragejobs.com/jobs/external/3de1ce48-1c6f-4930-abd3-9a4e7bc549e3?utm_source=github&utm_medium=list&utm_campaign=big-4) |
 | PwC | Financial Reporting &#38; Tax Compliance, Senior Associate | Canada | Full-time | 2026-12-23 | [Apply](https://www.leveragejobs.com/jobs/external/4ae42172-082f-4789-ab5a-c9477c80e1de?utm_source=github&utm_medium=list&utm_campaign=big-4) |
 | PwC | Risk Modeling Services P&#38;C - Senior Manager | United States | Full-time | 2026-12-23 | [Apply](https://www.leveragejobs.com/jobs/external/0f2585c5-a104-425a-b4b8-bfa0bf85cb4e?utm_source=github&utm_medium=list&utm_campaign=big-4) |
 | PwC | Insurance Managed Services - Manager | United States | Full-time | 2026-12-23 | [Apply](https://www.leveragejobs.com/jobs/external/179a4a83-d67d-436e-a171-534b4263a0f6?utm_source=github&utm_medium=list&utm_campaign=big-4) |
@@ -182,6 +183,7 @@ Updated daily by Leverage Jobs. Apply on leveragejobs.com.
 | KPMG | Partner Administrative Assistant/Receptionist | London, Canada | Full-time | 2026-12-11 | [Apply](https://www.leveragejobs.com/jobs/external/8473e8cb-88b0-41e1-81f1-11a490283daa?utm_source=github&utm_medium=list&utm_campaign=big-4) |
 | KPMG | Tax Technician, Enterprise Tax/Family Office – Asia Pacific Network | Vancouver, Canada; Langley, Canada | Full-time | 2026-12-11 | [Apply](https://www.leveragejobs.com/jobs/external/996a2ed7-ebc3-4220-8d54-4aaae2e9dd50?utm_source=github&utm_medium=list&utm_campaign=big-4) |
 | KPMG | Consultant/Senior Consultant, Functional Analyst - Cloud &#38; Software Engineering | Montreal, Canada; Quebec City, Canada | Full-time | 2026-12-11 | [Apply](https://www.leveragejobs.com/jobs/external/d7620e74-161d-41c8-9850-c7ae768a33c0?utm_source=github&utm_medium=list&utm_campaign=big-4) |
+| Eyebot | Director of Finance | Boston | Full-time | 2026-12-11 | [Apply](https://www.leveragejobs.com/jobs/external/6b28dc32-e7c5-419a-9596-4e137509f8c0?utm_source=github&utm_medium=list&utm_campaign=big-4) |
 | KPMG | Senior Consultant, Financial Services-Insurance &#38; Wealth &#38; Asset Management | Toronto, Canada | Full-time | 2026-12-11 | [Apply](https://www.leveragejobs.com/jobs/external/1fc38826-848c-4942-9b44-6ea9216f4e42?utm_source=github&utm_medium=list&utm_campaign=big-4) |
 | KPMG | Manager, Financial Services-Wealth &#38; Asset Management | Toronto, Canada | Full-time | 2026-12-11 | [Apply](https://www.leveragejobs.com/jobs/external/a2c50147-a799-4995-9b74-5558e6a3328f?utm_source=github&utm_medium=list&utm_campaign=big-4) |
 | KPMG | Senior Consultant, Financial Services-Insurance | Toronto, Canada | Full-time | 2026-12-11 | [Apply](https://www.leveragejobs.com/jobs/external/8c34e382-ddc6-4895-9e5e-ee2fe2191a33?utm_source=github&utm_medium=list&utm_campaign=big-4) |
@@ -309,6 +311,4 @@ Updated daily by Leverage Jobs. Apply on leveragejobs.com.
 | PwC | Senior Associate, Azure AI Engineer | United States | Full-time | 2026-12-07 | [Apply](https://www.leveragejobs.com/jobs/external/560826c5-2bd5-4e4e-ad21-42f4cd4c77ff?utm_source=github&utm_medium=list&utm_campaign=big-4) |
 | PwC | New York - Tax JD - Intern - Summer 2027 | NY-New York | Internship | 2026-12-07 | [Apply](https://www.leveragejobs.com/jobs/external/02839453-ec20-4fc3-aa30-27289354cee9?utm_source=github&utm_medium=list&utm_campaign=big-4) |
 | PwC | Chicago - Tax JD - Intern - Summer 2027 | IL-Chicago | Internship | 2026-12-07 | [Apply](https://www.leveragejobs.com/jobs/external/11d32a87-fd92-47d3-89d2-541bc647efe4?utm_source=github&utm_medium=list&utm_campaign=big-4) |
-| PwC | New York - Tax LLM - Associate - Summer/Fall 2027 | NY-New York | Full-time | 2026-12-07 | [Apply](https://www.leveragejobs.com/jobs/external/2b5a373f-3934-4718-b15b-83d0232a3431?utm_source=github&utm_medium=list&utm_campaign=big-4) |
-| PwC | Boston - Tax JD - Intern - Summer 2027 | MA-Boston | Internship | 2026-12-07 | [Apply](https://www.leveragejobs.com/jobs/external/36944389-5ce4-45a1-8621-5ef2f6b318da?utm_source=github&utm_medium=list&utm_campaign=big-4) |
 | PwC | Front Office Strategy Consulting - Sales Strategy Manager | United States | Full-time | 2026-12-07 | [Apply](https://www.leveragejobs.com/jobs/external/fc09b64c-3056-4190-9a9b-e157a1fcbaa5?utm_source=github&utm_medium=list&utm_campaign=big-4) |
