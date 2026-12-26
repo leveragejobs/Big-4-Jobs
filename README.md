@@ -2,7 +2,7 @@
 
 Updated daily by Leverage Jobs. Apply on leveragejobs.com.
 
-**Total jobs:** 300 · **Updated:** 2026-12-25 UTC
+**Total jobs:** 300 · **Updated:** 2026-12-26 UTC
 
 ## How to use
 
@@ -12,6 +12,12 @@ Updated daily by Leverage Jobs. Apply on leveragejobs.com.
 
 | Company | Role | Location | Type | Posted | Apply |
 | --- | --- | --- | --- | --- | --- |
+| PwC | Private Tax, Experienced Associate | Canada / United Kingdom | Full-time | 2026-12-25 | [Apply](https://www.leveragejobs.com/jobs/external/48da756a-af0d-4826-a597-6d834a0fc0e1?utm_source=github&utm_medium=list&utm_campaign=big-4) |
+| PwC | Acceleration Center Healthcare Business Analyst - Experienced Associate | United States | Full-time | 2026-12-25 | [Apply](https://www.leveragejobs.com/jobs/external/6f759889-d1ce-4d8c-8eb1-8d2b256ae322?utm_source=github&utm_medium=list&utm_campaign=big-4) |
+| PwC | Acceleration Center Healthcare Business Analyst - Senior Associate | United States | Full-time | 2026-12-25 | [Apply](https://www.leveragejobs.com/jobs/external/a3d02149-4f63-4bd2-afa1-f5b9d1bd6231?utm_source=github&utm_medium=list&utm_campaign=big-4) |
+| PwC | Digital &#38; AI Strategy Consultant - Senior Associate | United States | Full-time | 2026-12-25 | [Apply](https://www.leveragejobs.com/jobs/external/af9bf6f4-e184-403a-87b3-5d209e86cb87?utm_source=github&utm_medium=list&utm_campaign=big-4) |
+| PwC | Digital &#38; AI Strategy - AI/Enterprise Architecture - Manager | United States | Full-time | 2026-12-25 | [Apply](https://www.leveragejobs.com/jobs/external/b85ab9d6-395c-4e17-9d49-cd2df422dc72?utm_source=github&utm_medium=list&utm_campaign=big-4) |
+| PwC | Digital &#38; AI Strategy Consultant - Manager | United States | Full-time | 2026-12-25 | [Apply](https://www.leveragejobs.com/jobs/external/c60e145e-f447-4f85-8360-08c49cbb2755?utm_source=github&utm_medium=list&utm_campaign=big-4) |
 | PwC | Financial Markets &#38; Real Estate - Real Estate Data and Technology Senior Consultant | United States | Full-time | 2026-12-24 | [Apply](https://www.leveragejobs.com/jobs/external/214ce529-aabe-474b-a109-a54e1fb0d40b?utm_source=github&utm_medium=list&utm_campaign=big-4) |
 | PwC | Financial Markets &#38; Real Estate - General Corporate Real Estate Consultant - Senior Associate | United States | Full-time | 2026-12-24 | [Apply](https://www.leveragejobs.com/jobs/external/4edd31e5-ee52-4efa-9dce-dd68515443ae?utm_source=github&utm_medium=list&utm_campaign=big-4) |
 | eyecarecenter | Assistant Office Manager | Rocky Mount, NC / Rocky Mount - Sunset, Rocky Mount, North Carolina, United States | Full-time | 2026-12-23 | [Apply](https://www.leveragejobs.com/jobs/external/3de1ce48-1c6f-4930-abd3-9a4e7bc549e3?utm_source=github&utm_medium=list&utm_campaign=big-4) |
@@ -205,7 +211,7 @@ Updated daily by Leverage Jobs. Apply on leveragejobs.com.
 | KPMG | Consultant/Senior Consultant, Software Delivery Developer - Cloud &#38; Software Engineering | Montreal, Canada | Full-time | 2026-12-10 | [Apply](https://www.leveragejobs.com/jobs/external/e92e904a-4dbf-46b6-9494-1c4fcbc3a645?utm_source=github&utm_medium=list&utm_campaign=big-4) |
 | KPMG | Senior Manager, Client Administration - Ontario &#38; Atlantic | Toronto, Canada; Vaughan, Canada; St. John's, Canada; Halifax, Canada; Fredericton, Canada; Moncton, Canada; Saint John, Canada; Ottawa, Canada; Kanata, Canada; Sudbury, Canada; Sault Ste. Marie, Canada; Hamilton, Canada; Oakville, Canada; Kitchener, Canada; Windsor, Canada; London, Canada; Kingston | Full-time | 2026-12-10 | [Apply](https://www.leveragejobs.com/jobs/external/0f8a4fdd-67e6-4b40-9c79-33cf08eaa61f?utm_source=github&utm_medium=list&utm_campaign=big-4) |
 | KPMG | Consultant/Senior Consultant, Transfer Pricing | Vancouver, Canada | Full-time | 2026-12-10 | [Apply](https://www.leveragejobs.com/jobs/external/733c0e3c-0206-4512-b39f-3c458c5cec3c?utm_source=github&utm_medium=list&utm_campaign=big-4) |
-| Eye Security | Social Media and Communication Executive (m/f/x) | Netherlands / Germany / United Kingdom | Full-time | 2026-12-10 | [Apply](https://www.leveragejobs.com/jobs/external/ac8d4fdd-255e-46b5-8615-e49313823af0?utm_source=github&utm_medium=list&utm_campaign=big-4) |
+| Eye Security | Social Media and Communications Executive (m/f/x) | Netherlands / Germany / United Kingdom | Full-time | 2026-12-10 | [Apply](https://www.leveragejobs.com/jobs/external/ac8d4fdd-255e-46b5-8615-e49313823af0?utm_source=github&utm_medium=list&utm_campaign=big-4) |
 | PwC | Corporate Tax, Senior Manager | Calgary | Full-time | 2026-12-10 | [Apply](https://www.leveragejobs.com/jobs/external/1442dbb4-39d8-4e1d-80b7-83390b51e9bf?utm_source=github&utm_medium=list&utm_campaign=big-4) |
 | PwC | AI Engineering Lead, Manager | Vancouver | Full-time | 2026-12-10 | [Apply](https://www.leveragejobs.com/jobs/external/1f2118cc-506a-47ab-88c6-c126ac857522?utm_source=github&utm_medium=list&utm_campaign=big-4) |
 | PwC | Corporate Tax, Manager | Calgary | Full-time | 2026-12-10 | [Apply](https://www.leveragejobs.com/jobs/external/24d01b62-2ad5-4fa7-a626-0adc5631014d?utm_source=github&utm_medium=list&utm_campaign=big-4) |
@@ -306,9 +312,3 @@ Updated daily by Leverage Jobs. Apply on leveragejobs.com.
 | PwC | Sustainability Assurance Associate (Bilingual EN/FR) | Montreal | Full-time | 2026-12-07 | [Apply](https://www.leveragejobs.com/jobs/external/04992e09-d8fa-47d9-8917-02c9e254fad2?utm_source=github&utm_medium=list&utm_campaign=big-4) |
 | PwC | Private Wealth - Cross Border Tax, Manager | Toronto | Full-time | 2026-12-07 | [Apply](https://www.leveragejobs.com/jobs/external/076ff755-3c59-418f-aeec-56f3d481929d?utm_source=github&utm_medium=list&utm_campaign=big-4) |
 | PwC | Private Wealth - Cross Border Tax, Senior Manager | Toronto | Full-time | 2026-12-07 | [Apply](https://www.leveragejobs.com/jobs/external/2317399f-a929-44d1-b88a-608a7b2c4ee6?utm_source=github&utm_medium=list&utm_campaign=big-4) |
-| PwC | Payments and Open Banking Consulting, Director | Toronto | Full-time | 2026-12-07 | [Apply](https://www.leveragejobs.com/jobs/external/71521ea1-c77a-4c42-8abc-b17952ac7f51?utm_source=github&utm_medium=list&utm_campaign=big-4) |
-| PwC | Senior Associate, Workflows and Automation (Sr. ServiceNow Developer) | Canada | Full-time | 2026-12-07 | [Apply](https://www.leveragejobs.com/jobs/external/79c7f546-65ef-4fe2-b3ab-f929fb01de1d?utm_source=github&utm_medium=list&utm_campaign=big-4) |
-| PwC | Senior Associate, Azure AI Engineer | United States | Full-time | 2026-12-07 | [Apply](https://www.leveragejobs.com/jobs/external/560826c5-2bd5-4e4e-ad21-42f4cd4c77ff?utm_source=github&utm_medium=list&utm_campaign=big-4) |
-| PwC | New York - Tax JD - Intern - Summer 2027 | NY-New York | Internship | 2026-12-07 | [Apply](https://www.leveragejobs.com/jobs/external/02839453-ec20-4fc3-aa30-27289354cee9?utm_source=github&utm_medium=list&utm_campaign=big-4) |
-| PwC | Chicago - Tax JD - Intern - Summer 2027 | IL-Chicago | Internship | 2026-12-07 | [Apply](https://www.leveragejobs.com/jobs/external/11d32a87-fd92-47d3-89d2-541bc647efe4?utm_source=github&utm_medium=list&utm_campaign=big-4) |
-| PwC | Front Office Strategy Consulting - Sales Strategy Manager | United States | Full-time | 2026-12-07 | [Apply](https://www.leveragejobs.com/jobs/external/fc09b64c-3056-4190-9a9b-e157a1fcbaa5?utm_source=github&utm_medium=list&utm_campaign=big-4) |
