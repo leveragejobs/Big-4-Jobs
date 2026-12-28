@@ -2,7 +2,7 @@
 
 Updated daily by Leverage Jobs. Apply on leveragejobs.com.
 
-**Total jobs:** 300 · **Updated:** 2026-12-27 UTC
+**Total jobs:** 300 · **Updated:** 2026-12-28 UTC
 
 ## How to use
 
@@ -12,6 +12,7 @@ Updated daily by Leverage Jobs. Apply on leveragejobs.com.
 
 | Company | Role | Location | Type | Posted | Apply |
 | --- | --- | --- | --- | --- | --- |
+| PwC | Nashville - Tax - Associate - Summer/Fall 2027 | TN-Nashville | Full-time | 2026-12-28 | [Apply](https://www.leveragejobs.com/jobs/external/31e3270b-a918-437b-85af-3c3963d14112?utm_source=github&utm_medium=list&utm_campaign=big-4) |
 | PwC | Private Tax, Experienced Associate | Canada / United Kingdom | Full-time | 2026-12-25 | [Apply](https://www.leveragejobs.com/jobs/external/48da756a-af0d-4826-a597-6d834a0fc0e1?utm_source=github&utm_medium=list&utm_campaign=big-4) |
 | PwC | Acceleration Center Healthcare Business Analyst - Experienced Associate | United States | Full-time | 2026-12-25 | [Apply](https://www.leveragejobs.com/jobs/external/6f759889-d1ce-4d8c-8eb1-8d2b256ae322?utm_source=github&utm_medium=list&utm_campaign=big-4) |
 | PwC | Acceleration Center Healthcare Business Analyst - Senior Associate | United States | Full-time | 2026-12-25 | [Apply](https://www.leveragejobs.com/jobs/external/a3d02149-4f63-4bd2-afa1-f5b9d1bd6231?utm_source=github&utm_medium=list&utm_campaign=big-4) |
@@ -311,4 +312,3 @@ Updated daily by Leverage Jobs. Apply on leveragejobs.com.
 | KPMG | QC - Risk Services - Intern Cyber Security &#124; 2027 | Montreal, Canada | Internship | 2026-12-07 | [Apply](https://www.leveragejobs.com/jobs/external/d711355b-b044-45d8-9da8-050c1da1867e?utm_source=github&utm_medium=list&utm_campaign=big-4) |
 | PwC | Sustainability Assurance Associate (Bilingual EN/FR) | Montreal | Full-time | 2026-12-07 | [Apply](https://www.leveragejobs.com/jobs/external/04992e09-d8fa-47d9-8917-02c9e254fad2?utm_source=github&utm_medium=list&utm_campaign=big-4) |
 | PwC | Private Wealth - Cross Border Tax, Manager | Toronto | Full-time | 2026-12-07 | [Apply](https://www.leveragejobs.com/jobs/external/076ff755-3c59-418f-aeec-56f3d481929d?utm_source=github&utm_medium=list&utm_campaign=big-4) |
-| PwC | Private Wealth - Cross Border Tax, Senior Manager | Toronto | Full-time | 2026-12-07 | [Apply](https://www.leveragejobs.com/jobs/external/2317399f-a929-44d1-b88a-608a7b2c4ee6?utm_source=github&utm_medium=list&utm_campaign=big-4) |
