@@ -2,7 +2,7 @@
 
 Updated daily by Leverage Jobs. Apply on leveragejobs.com.
 
-**Total jobs:** 300 · **Updated:** 2026-12-28 UTC
+**Total jobs:** 300 · **Updated:** 2026-12-29 UTC
 
 ## How to use
 
@@ -12,6 +12,7 @@ Updated daily by Leverage Jobs. Apply on leveragejobs.com.
 
 | Company | Role | Location | Type | Posted | Apply |
 | --- | --- | --- | --- | --- | --- |
+| EyeCare Associates | Assistant Office Manager | Vestavia Hills, AL / Cahaba, Birmingham, Alabama, United States | Full-time | 2026-12-28 | [Apply](https://www.leveragejobs.com/jobs/external/b5776b86-e8b6-4e31-80da-29d114ea6eba?utm_source=github&utm_medium=list&utm_campaign=big-4) |
 | PwC | Nashville - Tax - Associate - Summer/Fall 2027 | TN-Nashville | Full-time | 2026-12-28 | [Apply](https://www.leveragejobs.com/jobs/external/31e3270b-a918-437b-85af-3c3963d14112?utm_source=github&utm_medium=list&utm_campaign=big-4) |
 | PwC | Private Tax, Experienced Associate | Canada / United Kingdom | Full-time | 2026-12-25 | [Apply](https://www.leveragejobs.com/jobs/external/48da756a-af0d-4826-a597-6d834a0fc0e1?utm_source=github&utm_medium=list&utm_campaign=big-4) |
 | PwC | Acceleration Center Healthcare Business Analyst - Experienced Associate | United States | Full-time | 2026-12-25 | [Apply](https://www.leveragejobs.com/jobs/external/6f759889-d1ce-4d8c-8eb1-8d2b256ae322?utm_source=github&utm_medium=list&utm_campaign=big-4) |
@@ -155,7 +156,6 @@ Updated daily by Leverage Jobs. Apply on leveragejobs.com.
 | KPMG | Senior Manager, Infrastructure, Capital Projects &#38; Sustainability Advisory - Project Finance | Vancouver, Canada | Full-time | 2026-12-14 | [Apply](https://www.leveragejobs.com/jobs/external/4ff134f2-76aa-43d7-8c96-8fa8801660d8?utm_source=github&utm_medium=list&utm_campaign=big-4) |
 | KPMG | KPMG Fraser Valley Private Enterprise Audit Mentorship Program 2027 | Langley, Canada; Abbotsford, Canada; Chilliwack, Canada | Full-time | 2026-12-14 | [Apply](https://www.leveragejobs.com/jobs/external/eb7c6d67-ff62-4acc-97e3-8512ce2efe1a?utm_source=github&utm_medium=list&utm_campaign=big-4) |
 | KPMG | Senior Consultant, Databricks Data Engineer, Data &#38; AI | Calgary, Canada; Vancouver, Canada; Calgary, Canada | Full-time | 2026-12-14 | [Apply](https://www.leveragejobs.com/jobs/external/dfc1ea97-bf69-4a7c-a651-b89357784bba?utm_source=github&utm_medium=list&utm_campaign=big-4) |
-| EyeCare Associates | Optical Sales | Birmingham, AL / Trussville, Birmingham, Alabama, United States | Full-time | 2026-12-14 | [Apply](https://www.leveragejobs.com/jobs/external/a5de3b98-089a-4be5-8632-e270b3b41152?utm_source=github&utm_medium=list&utm_campaign=big-4) |
 | PwC | Valuations Senior Manager | Toronto | Full-time | 2026-12-14 | [Apply](https://www.leveragejobs.com/jobs/external/3aa03dd8-262c-4853-8684-accd373210d4?utm_source=github&utm_medium=list&utm_campaign=big-4) |
 | PwC | Delivering Deal Value, Senior Manager | Toronto | Full-time | 2026-12-14 | [Apply](https://www.leveragejobs.com/jobs/external/4a418205-c5e9-4486-8874-985b38497429?utm_source=github&utm_medium=list&utm_campaign=big-4) |
 | PwC | Transfer Pricing, Customs and International Trade, Senior Associate | Toronto | Full-time | 2026-12-14 | [Apply](https://www.leveragejobs.com/jobs/external/5c0405aa-f70e-4c46-94e1-4288003ab2d7?utm_source=github&utm_medium=list&utm_campaign=big-4) |
